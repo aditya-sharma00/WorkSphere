@@ -1,11 +1,8 @@
 using Microsoft.EntityFrameworkCore;
-using WorkHub.Data;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Database (SQL Server via EF Core)
-builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // CORS for the WorkDesk (Expo) frontend
 const string FrontendCorsPolicy = "Frontend";
